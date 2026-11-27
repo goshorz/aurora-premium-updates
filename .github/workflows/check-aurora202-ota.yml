@@ -1,0 +1,31 @@
+name: Verify LIVE Aurora Premium 2.0.2 OTA
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/check-aurora202-ota.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Verify public manifest and both identical signed downloads
+        shell: bash
+        run: |
+          set -euo pipefail
+          URL='https://goshorz.github.io/aurora-premium-updates'
+          APK='Aurora-Premium-2.0.2-Official-SIGNED.apk'
+          PRIMARY='https://github.com/goshorz/aurora-premium-releases/releases/download/v2.0.2-official/Aurora-Premium-2.0.2-Official-SIGNED.apk'
+          HASH='54572b650ccc61f1eb5da41ea4263b9b713c75f3bcd7b358e1553d668416e9f3'
+          curl -fLsS --retry 3 --max-time 45 "$PRIMARY" -o primary.apk
+          echo "$HASH  primary.apk" | sha256sum --check
+          for n in $(seq 1 24); do
+            if curl -fLsS --max-time 15 "$URL/manifest.json?check=$n" -o live.json && jq -e --arg url "$PRIMARY" '.versionCode == 181 and .versionName == "2.0.2" and .downloadUrl == $url' live.json && curl -fLsS --max-time 20 "$URL/downloads/$APK?check=$n" -o mirror.apk && echo "$HASH  mirror.apk" | sha256sum --check; then
+              echo 'LIVE OTA 2.0.2 and both downloads verified'
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1
