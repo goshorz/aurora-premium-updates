@@ -1,0 +1,414 @@
+[
+  {
+    "id": "s01",
+    "name": "ENERGY",
+    "group": "RadioPlay",
+    "streams": [
+      "https://play.global.audio/nrjhi.aac",
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ENERGYAAC_H.aac"
+    ],
+    "unverified": false,
+    "logo": "https://media.metacast.eu/pictures/10_2015/OdriLYWpbHJqKDAcGCMv-7384.png"
+  },
+  {
+    "id": "s06",
+    "name": "Авторадио",
+    "group": "RadioPlay",
+    "streams": [
+      "https://play.global.audio/avtoradiohi.aac",
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_H.aac"
+    ],
+    "unverified": false,
+    "logo": "https://www.radioplay.bg/assets/logos/avtoradio.png"
+  },
+  {
+    "id": "s13",
+    "name": "Веселина",
+    "group": "NOVA / Neterra",
+    "streams": [
+      "https://nova-radio.neterra.tv/veselina"
+    ],
+    "unverified": false
+  },
+  {
+    "id": "s07",
+    "name": "Вероника",
+    "group": "RadioPlay",
+    "streams": [
+      "https://play.global.audio/veronikahi.aac",
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_VERONIKAAAC_H.aac"
+    ],
+    "unverified": false,
+    "logo": "https://www.radioplay.bg/assets/logos/radioveronika.png"
+  },
+  {
+    "id": "s02",
+    "name": "CITY",
+    "group": "RadioPlay",
+    "streams": [
+      "https://play.global.audio/cityhi.aac",
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_CITYAAC_H.aac",
+      "https://play.global.audio/city128"
+    ],
+    "unverified": false,
+    "logo": "https://media.metacast.eu/pictures/10_2016/ictzgb1hLWNM5mEDyu8K-16159.png"
+  },
+  {
+    "id": "s15",
+    "name": "Витоша",
+    "group": "NOVA / Neterra",
+    "streams": [
+      "https://nova-radio.neterra.tv/vitosha"
+    ],
+    "unverified": false
+  },
+  {
+    "id": "s14",
+    "name": "The Voice",
+    "group": "NOVA / Neterra",
+    "streams": [
+      "https://nova-radio.neterra.tv/thevoice"
+    ],
+    "unverified": false
+  },
+  {
+    "id": "s23",
+    "name": "Fresh!",
+    "group": "Fresh Media",
+    "streams": [
+      "https://streamer.atlantis.bg:8443/fresh"
+    ],
+    "unverified": false,
+    "logo": "https://radiofmplus.bg/i/radio/fresh.png"
+  },
+  {
+    "id": "s42",
+    "name": "Радио Мая",
+    "group": "Други",
+    "streams": [
+      "https://radio.rn-tv.com:8000/stream/1/"
+    ],
+    "unverified": false,
+    "logo": "https://static2.mytuner.mobi/media/tvos_radios/22dfhr5xttya.png"
+  },
+  {
+    "id": "s38",
+    "name": "Power FM",
+    "group": "Други",
+    "streams": [
+      "http://a1.virtualradio.eu:8000/powerfm.mp3"
+    ],
+    "unverified": false,
+    "logo": "https://www.cem.bg/files/1352293667330PowerFM_big.gif"
+  },
+  {
+    "id": "s24",
+    "name": "FM+",
+    "group": "Fresh Media",
+    "streams": [
+      "https://pulsar.atlantis.bg:8443/fmplusnew"
+    ],
+    "unverified": false,
+    "logo": "https://radiofmplus.bg/i/radio/fmplus.png"
+  },
+  {
+    "id": "s03",
+    "name": "БГ Радио",
+    "group": "RadioPlay",
+    "streams": [
+      "https://play.global.audio/bgradiohi.aac",
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/BG_RADIOAAC_H.aac"
+    ],
+    "unverified": false,
+    "logo": "https://media.metacast.eu/pictures/07_2015/lVGzkB8cUw9iJIOudM6W-5318.png"
+  },
+  {
+    "id": "s37",
+    "name": "БНР Traffic+",
+    "group": "БНР",
+    "streams": [
+      "https://e106-ts.cdn.bg/regstations/fls/Traffic.stream/playlist.m3u8"
+    ],
+    "unverified": false,
+    "logo": "https://binar.bg/assets/bnr-traffic-plus.png"
+  },
+  {
+    "id": "s31",
+    "name": "N-JOY",
+    "group": "bTV Radio",
+    "streams": [
+      "https://cdn.bweb.bg/radio/njoy.mp3"
+    ],
+    "unverified": false
+  },
+  {
+    "id": "s04",
+    "name": "Радио 1",
+    "group": "RadioPlay",
+    "streams": [
+      "https://play.global.audio/radio1hi.aac",
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_1AAC_H.aac"
+    ],
+    "unverified": false,
+    "logo": "https://media.metacast.eu/pictures/11_2015/k1RAhBlx0YU67dP5uVOc-7898.png"
+  },
+  {
+    "id": "s26",
+    "name": "Melody",
+    "group": "Fresh Media",
+    "streams": [
+      "https://pulsar.atlantis.bg:8443/melody"
+    ],
+    "unverified": false,
+    "logo": "https://radiofmplus.bg/i/radio/melody.png"
+  },
+  {
+    "id": "s43",
+    "name": "6 без 10",
+    "group": "RadioPlay",
+    "streams": [
+      "https://play.global.audio/6bez10hi.aac",
+      "https://play.global.audio/6bez10.aac"
+    ],
+    "unverified": false,
+    "logo": "https://www.radioplay.bg/assets/logos/6bez10.png"
+  },
+  {
+    "id": "s19",
+    "name": "Voice of Bulgaria",
+    "group": "NOVA / Neterra",
+    "streams": [
+      "https://nova-radio.neterra.tv/voiceofbg"
+    ],
+    "unverified": false
+  },
+  {
+    "id": "s39",
+    "name": "Радио Ultra",
+    "group": "Други",
+    "streams": [
+      "http://88.80.96.25:40070/ultra.mp3"
+    ],
+    "unverified": false,
+    "logo": "https://www.cem.bg/files/140663360558733.jpg"
+  },
+  {
+    "id": "s16",
+    "name": "Magic FM",
+    "group": "NOVA / Neterra",
+    "streams": [
+      "https://nova-radio.neterra.tv/magicfm"
+    ],
+    "unverified": false
+  },
+  {
+    "id": "s17",
+    "name": "Веселина Ретро",
+    "group": "NOVA / Neterra",
+    "streams": [
+      "https://nova-radio.neterra.tv/veselinaretro"
+    ],
+    "unverified": false
+  },
+  {
+    "id": "s18",
+    "name": "Веселина Фолк",
+    "group": "NOVA / Neterra",
+    "streams": [
+      "https://nova-radio.neterra.tv/veselinafolk"
+    ],
+    "unverified": false
+  },
+  {
+    "id": "s20",
+    "name": "Magic 90s",
+    "group": "NOVA / Neterra",
+    "streams": [
+      "https://nova-radio.neterra.tv/magicparty"
+    ],
+    "unverified": false
+  },
+  {
+    "id": "s41",
+    "name": "Euronews Radio",
+    "group": "Други",
+    "streams": [
+      "https://play.euronews.bg/euronews-high"
+    ],
+    "unverified": true,
+    "logo": "https://cem.bg/files/165035544948625.jpg"
+  },
+  {
+    "id": "s10",
+    "name": "ENERGY 90s",
+    "group": "RadioPlay",
+    "streams": [
+      "https://play.global.audio/energy-90shi.aac"
+    ],
+    "unverified": false,
+    "logo": "https://media.metacast.eu/pictures/05_2016/1u3XLwvIqfH9hrgS24iT-12813.png"
+  },
+  {
+    "id": "s12",
+    "name": "Nova NEWS",
+    "group": "RadioPlay",
+    "streams": [
+      "https://play.global.audio/novanewshi.aac"
+    ],
+    "unverified": false,
+    "logo": "https://www.radioplay.bg/assets/logos/novanews_25.png"
+  },
+  {
+    "id": "s28",
+    "name": "Dolce Vita",
+    "group": "Fresh Media",
+    "streams": [
+      "https://pulsar.atlantis.bg:8443/dolcevita"
+    ],
+    "unverified": false,
+    "logo": "https://radiofmplus.bg/i/radio/dolcevita.png"
+  },
+  {
+    "id": "s30",
+    "name": "bTV Radio",
+    "group": "bTV Radio",
+    "streams": [
+      "https://cdn.bweb.bg/radio/btv-radio.mp3"
+    ],
+    "unverified": false
+  },
+  {
+    "id": "s09",
+    "name": "БГ Естрада",
+    "group": "RadioPlay",
+    "streams": [
+      "https://play.global.audio/bgestradahi.aac",
+      "https://playerservices.streamtheworld.com/api/livestream-redirect/BG_ESTRADAAAC_H.aac"
+    ],
+    "unverified": false,
+    "logo": "https://media.metacast.eu/pictures/01_2021/DWbGdwO2ntMCels09JiL-63902.png"
+  },
+  {
+    "id": "s11",
+    "name": "Коледното радио",
+    "group": "RadioPlay",
+    "streams": [
+      "https://play.global.audio/radio1-koledahi.aac"
+    ],
+    "unverified": false,
+    "logo": "https://www.radioplay.bg/assets/logos/koledno.png"
+  },
+  {
+    "id": "s25",
+    "name": "VIVA ROCK",
+    "group": "Fresh Media",
+    "streams": [
+      "https://streamer.atlantis.bg:8443/zrocknew"
+    ],
+    "unverified": false,
+    "logo": "https://radiofmplus.bg/i/radio/zrock.png"
+  },
+  {
+    "id": "s34",
+    "name": "БНР Хоризонт",
+    "group": "БНР",
+    "streams": [
+      "https://lb-hls.cdn.bg/2032/fls/Horizont.stream/playlist.m3u8"
+    ],
+    "unverified": false,
+    "logo": "https://www.radioplay.bg/assets/logos/bnr.png"
+  },
+  {
+    "id": "s21",
+    "name": "Magic Rock",
+    "group": "NOVA / Neterra",
+    "streams": [
+      "https://nova-radio.neterra.tv/magicrock"
+    ],
+    "unverified": false
+  },
+  {
+    "id": "s05",
+    "name": "Радио 1 Рок",
+    "group": "RadioPlay",
+    "streams": [
+      "https://play.global.audio/radio1rockhi.aac"
+    ],
+    "unverified": false,
+    "logo": "https://media.metacast.eu/pictures/12_2015/p1imdG6NBJS0wY3Wcrau-8923.png"
+  },
+  {
+    "id": "s08",
+    "name": "Радио NOVA",
+    "group": "RadioPlay",
+    "streams": [
+      "https://play.global.audio/novahi.aac"
+    ],
+    "unverified": false,
+    "logo": "https://www.radioplay.bg/assets/logos/radionova.png"
+  },
+  {
+    "id": "s22",
+    "name": "Kiss Lounge",
+    "group": "NOVA / Neterra",
+    "streams": [
+      "https://nova-radio.neterra.tv/kiss"
+    ],
+    "unverified": false
+  },
+  {
+    "id": "s27",
+    "name": "Classica",
+    "group": "Fresh Media",
+    "streams": [
+      "https://pulsar.atlantis.bg:8443/classica"
+    ],
+    "unverified": false,
+    "logo": "https://radiofmplus.bg/i/radio/radioclassica.png"
+  },
+  {
+    "id": "s29",
+    "name": "Z Rock",
+    "group": "bTV Radio",
+    "streams": [
+      "https://cdn.bweb.bg/radio/z-rock.mp3"
+    ],
+    "unverified": false
+  },
+  {
+    "id": "s32",
+    "name": "Classic FM",
+    "group": "bTV Radio",
+    "streams": [
+      "https://cdn.bweb.bg/radio/classic-fm.mp3"
+    ],
+    "unverified": false
+  },
+  {
+    "id": "s33",
+    "name": "Jazz FM",
+    "group": "bTV Radio",
+    "streams": [
+      "https://web.static.btv.bg/radio/jazzfm-radio-proxy/index.php"
+    ],
+    "unverified": false
+  },
+  {
+    "id": "s35",
+    "name": "БНР Христо Ботев",
+    "group": "БНР",
+    "streams": [
+      "https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8"
+    ],
+    "unverified": false
+  },
+  {
+    "id": "s36",
+    "name": "Радио София",
+    "group": "БНР",
+    "streams": [
+      "https://lb-hls.cdn.bg/2032/fls/Sofia.stream/playlist.m3u8"
+    ],
+    "unverified": false
+  }
+]
