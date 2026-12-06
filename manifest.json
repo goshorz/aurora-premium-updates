@@ -1,6 +1,6 @@
 {
-  "versionCode": 188,
-  "versionName": "2.1.2",
-  "notes": "Aurora Premium 2.1.2 — Living Weather Clean. Премахнати декоративното вълнообразно сияние и долният светлинен контур. Часовникът и датата са изместени с 10 px надясно. Запазени динамичните метеоикони, снежинките, дъждовните капки и деликатното сияние около метеоиконата. Запазени Smart Forecast, OLED защита, Cinema Mode, коледна украса, всички досегашни стилове и потребителски настройки. Оригинален цифров подпис; обновяване без деинсталиране.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.1.2-official/Aurora-Premium-2.1.2-Official-SIGNED.apk"
+  "versionCode": 189,
+  "versionName": "2.1.3",
+  "notes": "Aurora Premium 2.1.3 — Living Weather Fine Align. Часовникът и датата са приближени допълнително към температурата с до 10 px, с ограничение срещу застъпване. Премахнато е температурното сияние в Living Weather. Запазени динамичните метеоикони, снежинките, дъждовните капки, Smart Forecast, OLED защита, Cinema Mode, коледна украса, всички останали стилове и потребителски настройки. Оригинален цифров подпис; обновяване без деинсталиране.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.1.3-official/Aurora-Premium-2.1.3-Official-SIGNED.apk"
 }
