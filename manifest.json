@@ -1,6 +1,6 @@
 {
-  "versionCode": 194,
-  "versionName": "2.1.8",
-  "notes": "Aurora Premium 2.1.8 — Orbit. Нов 16-и стил Aurora Orbit с плавно вертикално превъртане на часовете и минутите, компактна подредба, центрирана дата и метеорологичен ред. Включва Living Vertical — часовник над датата, метеоиконата и температурата. Запазени Smart Forecast, OLED защита, Cinema Mode, атмосферни анимации, коледна украса и потребителски настройки. Без температурно сияние. Оригинален цифров подпис; обновяване без деинсталиране.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.1.8-official/Aurora-Premium-2.1.8-Official-SIGNED.apk"
+  "versionCode": 195,
+  "versionName": "2.1.9",
+  "notes": "Aurora Premium 2.1.9 — Orbit Refinement. По-фини контури, плавно избледняване на съседните цифри, по-тънка дата, по-деликатно двоеточие и по-мека сянка на температурата. Запазени механизъм, размери и подредба на часовника, всички стилове и настройки. Оригинален цифров подпис; обновяване без деинсталиране.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.1.9-official/Aurora-Premium-2.1.9-Official-SIGNED.apk"
 }
