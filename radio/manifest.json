@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "1.1.5",
+  "versionCode": 51,
+  "versionName": "1.1.6",
   "format": "aes-256-gcm-v1",
-  "downloadUrl": "https://raw.githubusercontent.com/goshorz/aurora-premium-updates/main/radio/releases/aurora-radio-50.enc",
-  "sha256": "b088b3b8ab4c516c04a97ba9f152250149f97aca09ed710413469fba8b9d2706"
+  "downloadUrl": "https://raw.githubusercontent.com/goshorz/aurora-premium-updates/main/radio/releases/aurora-radio-51.enc",
+  "sha256": "ec2567a13c568eeb610efb6a047488cbb08805fa7d640bc36ff2dc50e6545b66"
 }
