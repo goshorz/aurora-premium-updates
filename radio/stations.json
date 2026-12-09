@@ -259,6 +259,16 @@
     "logo": "https://www.radioplay.bg/assets/logos/novanews_25.png"
   },
   {
+    "id": "s44",
+    "name": "Дарик радио",
+    "group": "Други",
+    "streams": [
+      "https://darikradio.by.host.bg:8000/S2-128"
+    ],
+    "unverified": true,
+    "logo": "https://radioko.com/logos/231c5f3390e3c98a844b.webp"
+  },
+  {
     "id": "s28",
     "name": "Dolce Vita",
     "group": "Fresh Media",
