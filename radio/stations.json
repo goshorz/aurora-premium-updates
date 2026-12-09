@@ -263,7 +263,8 @@
     "name": "Дарик радио",
     "group": "Други",
     "streams": [
-      "https://darikradio.by.host.bg:8000/S2-128"
+      "https://a12.asurahosting.com/listen/darik_radio/radio.mp3",
+      "https://a12.asurahosting.com/listen/darik_radio/radio.mp3.m3u"
     ],
     "unverified": true,
     "logo": "https://raw.githubusercontent.com/goshorz/aurora-premium-updates/main/radio/logos/darik-radio.webp"
