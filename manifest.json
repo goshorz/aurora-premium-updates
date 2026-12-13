@@ -1,6 +1,6 @@
 {
-  "versionCode": 203,
-  "versionName": "2.1.17",
-  "notes": "Новогодишен часовник с фойерверки и Дядо Коледа през 15 минути по подразбиране. Интервалите се настройват отделно. По-широки зимни поздрави в Horizon, Atelier и Opal Crystal. За преглед избери „Покажи празнична тема за тест“ и датата 31 декември.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.1.17-official/Aurora-Premium-2.1.17-Official-SIGNED.apk"
+  "versionCode": 204,
+  "versionName": "2.1.18",
+  "notes": "Метео иконите Opal Live вече са включени по подразбиране за всичките 19 стила на часовника, включително Aurora Edge, Orbit, Chronos и Digital. За да върнеш предишните икони за даден стил, отвори „Метео икони Opal Live“ под размера на часовника, махни отметката до стила и избери „Приложи“.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.1.18-official/Aurora-Premium-2.1.18-Official-SIGNED.apk"
 }
