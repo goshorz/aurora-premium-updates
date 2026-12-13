@@ -1,6 +1,6 @@
 {
-  "versionCode": 202,
-  "versionName": "2.1.16",
-  "notes": "Коледната стълба вече се спуска от горния десен ъгъл независимо от позицията и размера на часовника. Дядо Коледа е с 12% по-малък. Поздравът „Весела Коледа!“ запазва размера си. За преглед избери „Покажи празнична тема за тест“ → „24–26 декември · Дядо Коледа и подарък“.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.1.16-official/Aurora-Premium-2.1.16-Official-SIGNED.apk"
+  "versionCode": 203,
+  "versionName": "2.1.17",
+  "notes": "Новогодишен часовник с фойерверки и Дядо Коледа през 15 минути по подразбиране. Интервалите се настройват отделно. По-широки зимни поздрави в Horizon, Atelier и Opal Crystal. За преглед избери „Покажи празнична тема за тест“ и датата 31 декември.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.1.17-official/Aurora-Premium-2.1.17-Official-SIGNED.apk"
 }
