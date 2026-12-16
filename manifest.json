@@ -1,6 +1,6 @@
 {
-  "versionCode": 204,
-  "versionName": "2.1.18",
-  "notes": "Метео иконите Opal Live вече са включени по подразбиране за всичките 19 стила на часовника, включително Aurora Edge, Orbit, Chronos и Digital. За да върнеш предишните икони за даден стил, отвори „Метео икони Opal Live“ под размера на часовника, махни отметката до стила и избери „Приложи“.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.1.18-official/Aurora-Premium-2.1.18-Official-SIGNED.apk"
+  "versionCode": 205,
+  "versionName": "2.1.19",
+  "notes": "В Aurora Edge снежното кълбо и останалите празнични украси са по-близо до датата. Гирляндът стои точно над нея през всички дни от седмицата. При стиловете с час най-отгоре украсата остава над цифрите. Коледната стълба и новогодишното отброяване запазват мястото си горе вдясно.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.1.19-official/Aurora-Premium-2.1.19-Official-SIGNED.apk"
 }
