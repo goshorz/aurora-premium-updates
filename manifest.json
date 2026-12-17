@@ -1,6 +1,6 @@
 {
-  "versionCode": 206,
-  "versionName": "2.2.0",
-  "notes": "Новото меню е разделено на шест раздела за по-лесно управление с дистанционното. При нова инсталация часовникът започва със стил Edge. При обновяване се запазва избраният стил.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.2.0-official/Aurora-Premium-2.2.0-Official-SIGNED.apk"
+  "versionCode": 207,
+  "versionName": "2.2.1",
+  "notes": "Два нови стила без кантове. Pure подрежда пълната дата над часа вдясно. Prestige поставя деня над часа и датата под него в центъра. Празничните украси следват горния ред. Избери от „Часовник“ → „Стил“. Досегашният ти избор се запазва.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.2.1-official/Aurora-Premium-2.2.1-Official-SIGNED.apk"
 }
