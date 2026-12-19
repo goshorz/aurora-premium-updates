@@ -1,6 +1,6 @@
 {
-  "versionCode": 209,
-  "versionName": "2.2.3",
-  "notes": "Vogue и Vogue Pulse вече са с размера на Edge. Цифрите са по-малки, а датата и температурата са по-близо една до друга. Vogue Pulse запазва 60-те точки на по-къса лента. Избраният мащаб се запазва.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.2.3-official/Aurora-Premium-2.2.3-Official-SIGNED.apk"
+  "versionCode": 210,
+  "versionName": "2.2.4",
+  "notes": "При Vogue и Vogue Pulse датата, иконата за времето и температурата вече са центрирани заедно под часа. Размерът на цифрите и избраният мащаб се запазват.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.2.4-official/Aurora-Premium-2.2.4-Official-SIGNED.apk"
 }
