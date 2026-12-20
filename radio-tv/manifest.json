@@ -1,8 +1,8 @@
 {
   "applicationId": "bg.aurora.radio.tv",
-  "versionCode": 4,
-  "versionName": "0.3.0",
+  "versionCode": 5,
+  "versionName": "0.3.1",
   "format": "aes-256-gcm-v1",
-  "downloadUrl": "https://raw.githubusercontent.com/goshorz/aurora-premium-updates/main/radio-tv/releases/aurora-radio-tv-4.enc",
-  "sha256": "f1b5db4932760c706a0bf0335a70b254ab01497c274b0d8607f27797e8599709"
+  "downloadUrl": "https://raw.githubusercontent.com/goshorz/aurora-premium-updates/main/radio-tv/releases/aurora-radio-tv-5.enc",
+  "sha256": "7ecd5ffc0033c7a0998fa957156bad22d0b36fe55bccc4ddf6da7dc61f6622a3"
 }
