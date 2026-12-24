@@ -1,6 +1,6 @@
 {
-  "versionCode": 210,
-  "versionName": "2.2.4",
-  "notes": "При Vogue и Vogue Pulse датата, иконата за времето и температурата вече са центрирани заедно под часа. Размерът на цифрите и избраният мащаб се запазват.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.2.4-official/Aurora-Premium-2.2.4-Official-SIGNED.apk"
+  "versionCode": 211,
+  "versionName": "2.2.5",
+  "notes": "Opal Live+ за всички 23 стила. Капките падат последователно, а метеоиконите се движат еднакво през деня и нощта. Автоматичното приглушаване и OLED Smart са изключени по подразбиране. Запазват се изрично избраните настройки.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.2.5-official/Aurora-Premium-2.2.5-Official-SIGNED.apk"
 }
