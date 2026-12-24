@@ -1,6 +1,6 @@
 {
-  "versionCode": 211,
-  "versionName": "2.2.5",
-  "notes": "Opal Live+ за всички 23 стила. Капките падат последователно, а метеоиконите се движат еднакво през деня и нощта. Автоматичното приглушаване и OLED Smart са изключени по подразбиране. Запазват се изрично избраните настройки.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.2.5-official/Aurora-Premium-2.2.5-Official-SIGNED.apk"
+  "versionCode": 212,
+  "versionName": "2.2.6",
+  "notes": "По-спокойно движение на Opal Live+ през деня и нощта. Дъждът е с 23% по-бавен, снегът с 15%, а облаците с 10%. Избраната настройка за скорост се запазва.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.2.6-official/Aurora-Premium-2.2.6-Official-SIGNED.apk"
 }
