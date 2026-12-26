@@ -1,6 +1,6 @@
 {
-  "versionCode": 214,
-  "versionName": "2.2.8",
-  "notes": "На 31 декември в 23:50 започва обратното броене до Нова година. Последните 10 секунди са анимирани. В полунощ се появяват поздрав и фойерверки. На 1 януари те се повтарят през 10 минути до 01:00, а след това на всеки кръгъл час. Часовникът запазва изгледа си от 2.2.7.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.2.8-official/Aurora-Premium-2.2.8-Official-SIGNED.apk"
+  "versionCode": 215,
+  "versionName": "2.3.0",
+  "notes": "Три нови стила в „Часовник → Стил“. Linea Compact подрежда часа и времето един до друг. Reed показва секундите с тънка линия, а Arc — с дъга около метеоиконата. Досегашният ти стил се запазва.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.3.0-official/Aurora-Premium-2.3.0-Official-SIGNED.apk"
 }
