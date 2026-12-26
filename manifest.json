@@ -1,6 +1,6 @@
 {
-  "versionCode": 215,
-  "versionName": "2.3.0",
-  "notes": "Три нови стила в „Часовник → Стил“. Linea Compact подрежда часа и времето един до друг. Reed показва секундите с тънка линия, а Arc — с дъга около метеоиконата. Досегашният ти стил се запазва.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.3.0-official/Aurora-Premium-2.3.0-Official-SIGNED.apk"
+  "versionCode": 216,
+  "versionName": "2.3.1",
+  "notes": "В Linea Compact, Reed и Arc зимният гирлянд вече следва ширината на часовника. Подаръкът е по-малък, а топлите светлини са подредени в плавна, почти хоризонтална дъга.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.3.1-official/Aurora-Premium-2.3.1-Official-SIGNED.apk"
 }
