@@ -1,6 +1,6 @@
 {
-  "versionCode": 213,
-  "versionName": "2.2.7",
-  "notes": "Силният дъжд вече пада по-бавно. Във Времето → Метео икони → Анимации → Скорост и преглед можеш да сравниш 16-те икони Opal Live+ на пет скорости. Плавна смяна на температурата и метеоиконите.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.2.7-official/Aurora-Premium-2.2.7-Official-SIGNED.apk"
+  "versionCode": 214,
+  "versionName": "2.2.8",
+  "notes": "На 31 декември в 23:50 започва обратното броене до Нова година. Последните 10 секунди са анимирани. В полунощ се появяват поздрав и фойерверки. На 1 януари те се повтарят през 10 минути до 01:00, а след това на всеки кръгъл час. Часовникът запазва изгледа си от 2.2.7.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.2.8-official/Aurora-Premium-2.2.8-Official-SIGNED.apk"
 }
