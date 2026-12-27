@@ -1,6 +1,6 @@
 {
-  "versionCode": 216,
-  "versionName": "2.3.1",
-  "notes": "В Linea Compact, Reed и Arc зимният гирлянд вече следва ширината на часовника. Подаръкът е по-малък, а топлите светлини са подредени в плавна, почти хоризонтална дъга.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.3.1-official/Aurora-Premium-2.3.1-Official-SIGNED.apk"
+  "versionCode": 217,
+  "versionName": "2.4.0",
+  "notes": "Новият стил Luna показва 16 анимирани дневни и нощни метеорологични изображения върху прозрачен фон. Под часа са датата, денят, температурата и празничната украса. Избери „Часовник“ → „Стил“ → „Aurora Luna“ → „Приложи“. Текущият ти стил се запазва.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.4.0-official/Aurora-Premium-2.4.0-Official-SIGNED.apk"
 }
