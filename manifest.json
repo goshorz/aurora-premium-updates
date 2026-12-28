@@ -1,6 +1,6 @@
 {
-  "versionCode": 218,
-  "versionName": "2.4.1",
-  "notes": "Luna вече използва същия размер на цифрите като Edge. Метеорологичното изображение е по-близо до часа. От „Часовник“ → „Размер“ можеш да избираш от 75% до 130%. След първия избор Luna запазва размера си отделно от Edge.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.4.1-official/Aurora-Premium-2.4.1-Official-SIGNED.apk"
+  "versionCode": 219,
+  "versionName": "2.4.2",
+  "notes": "Новият стил Edge Atmosphere запазва подредбата на Edge и добавя 16 анимирани дневни и нощни метеоизображения. В Luna и Edge Atmosphere краищата на облаците и мъглата вече преливат плавно. Избери „Часовник“ → „Стил“ → „Aurora Edge Atmosphere“ → „Приложи“. Размерът от 75% до 130% е общ с Edge.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.4.2-official/Aurora-Premium-2.4.2-Official-SIGNED.apk"
 }
