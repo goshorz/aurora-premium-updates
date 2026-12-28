@@ -1,6 +1,6 @@
 {
-  "versionCode": 217,
-  "versionName": "2.4.0",
-  "notes": "Новият стил Luna показва 16 анимирани дневни и нощни метеорологични изображения върху прозрачен фон. Под часа са датата, денят, температурата и празничната украса. Избери „Часовник“ → „Стил“ → „Aurora Luna“ → „Приложи“. Текущият ти стил се запазва.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.4.0-official/Aurora-Premium-2.4.0-Official-SIGNED.apk"
+  "versionCode": 218,
+  "versionName": "2.4.1",
+  "notes": "Luna вече използва същия размер на цифрите като Edge. Метеорологичното изображение е по-близо до часа. От „Часовник“ → „Размер“ можеш да избираш от 75% до 130%. След първия избор Luna запазва размера си отделно от Edge.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.4.1-official/Aurora-Premium-2.4.1-Official-SIGNED.apk"
 }
