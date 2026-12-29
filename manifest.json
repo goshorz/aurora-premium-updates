@@ -1,6 +1,6 @@
 {
-  "versionCode": 222,
-  "versionName": "2.5.1",
-  "notes": "Edge Atmosphere вече показва пълна луна при ясно и променливо време. Нощните облаци и светкавиците се виждат по-ясно, а при суграшица капките и снежинките се различават по-лесно. Скоростта на анимациите и размерът на иконите са запазени.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.5.1-official/Aurora-Premium-2.5.1-Official-SIGNED.apk"
+  "versionCode": 223,
+  "versionName": "2.5.2",
+  "notes": "Edge Atmosphere получава 14 нови икони от Atmosphere Ultra. При ясно време и променлива облачност през деня остават иконите и анимациите от 2.5.1. Размерът, позицията и настройките на часовника се запазват.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.5.2-official/Aurora-Premium-2.5.2-Official-SIGNED.apk"
 }
