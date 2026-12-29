@@ -1,6 +1,6 @@
 {
-  "versionCode": 223,
-  "versionName": "2.5.2",
-  "notes": "Edge Atmosphere получава 14 нови икони от Atmosphere Ultra. При ясно време и променлива облачност през деня остават иконите и анимациите от 2.5.1. Размерът, позицията и настройките на часовника се запазват.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.5.2-official/Aurora-Premium-2.5.2-Official-SIGNED.apk"
+  "versionCode": 224,
+  "versionName": "2.6.0",
+  "notes": "Smart Forecast 5.0 показва ориентировъчни часове на очакваните промени. В „Време“ избери „Мини метеостанция“ за 10 секунди с данните от станцията или настрой плавната смяна на температурата.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.6.0-official/Aurora-Premium-2.6.0-Official-SIGNED.apk"
 }
