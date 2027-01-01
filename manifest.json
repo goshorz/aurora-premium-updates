@@ -1,6 +1,6 @@
 {
-  "versionCode": 224,
-  "versionName": "2.6.0",
-  "notes": "Smart Forecast 5.0 показва ориентировъчни часове на очакваните промени. В „Време“ избери „Мини метеостанция“ за 10 секунди с данните от станцията или настрой плавната смяна на температурата.",
-  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.6.0-official/Aurora-Premium-2.6.0-Official-SIGNED.apk"
+  "versionCode": 225,
+  "versionName": "2.7.0",
+  "notes": "31 празнични сцени с анимирани поздрави през 15 минути. Украсата до датата се подрежда според дължината на деня от седмицата. При съвпадение на празници поздравите се редуват до 20 ч. На 2 юни в 12 ч. има две минути почит без звук.",
+  "downloadUrl": "https://github.com/goshorz/aurora-premium-releases/releases/download/v2.7.0-official/Aurora-Premium-2.7.0-Official-SIGNED.apk"
 }
